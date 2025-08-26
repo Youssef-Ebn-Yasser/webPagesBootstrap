@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&family=Cairo:wght@200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HU:wght@100..400&display=swap');
+
+:root {
+    --main-color:#ff6003;
+    --second-color:#092032;
+}
+
+* {
+    font-family: "barlow",sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--second-color) !important;
+    text-decoration: none;
+}
+
+
+.header {
+    padding: 5px;
+    background-color: var(--main-color);
+}
+
+.icons i {
+    background-color: #ffffff4a;
+    padding: 10px;
+    margin: 1px;
+    border-radius: 50%;
+    transition: .4s;
+}
+
+.icons i:hover {
+    background-color: #ffffff;
+    color: var(--main-color);
+}
+
+h1 span {
+    color: var(--main-color);
+}
+
+.navbar {
+    box-shadow: 0px 6px 30px rgba(0, 0, 0, .08);
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav  .active {
+    color: var(--main-color) !important;
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--second-color);
+}
+
+.btn {
+    display: block;
+
+}
+
+.btn-brand {
+    padding: 9px 28px !important;
+    background-color: var(--main-color) !important;
+    color: #ffffff !important;
+    border-color: var(--main-color)  !important;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-brand:hover {
+    background-color: #b74803 !important;
+}
